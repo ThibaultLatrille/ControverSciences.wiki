@@ -10,8 +10,8 @@
 
 ***
 
-Edge 
-EdgeVote 
+* Edge 
+* EdgeVote 
 
 ***
 
