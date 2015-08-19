@@ -9,4 +9,4 @@ The only views that aren't i18n compatible are the following:
 - /static_pages/terms.html.erb
 - /static_pages/newsletter.html.erb
 
-As such they would need a localized counterpart, for example /static_pages/en.terms.html.erb
+As such they would need a localized counterpart, for example /static_pages/terms.en.html.erb
